@@ -1,0 +1,3 @@
+body {
+	font-weaght:15px;
+}
